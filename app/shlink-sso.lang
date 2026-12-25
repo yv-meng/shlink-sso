@@ -1,0 +1,181 @@
+[zh-cn]
+name = "Shlink URL Shortener"
+auth = "Awa"
+descript = "Shlink URL Shortener: Shlink 的 TOS 认证网关、访问审计与 webhook 事件入口；把短链/访问/标签/域名/用户事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/shlink-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[zh-hk]
+name = "Shlink URL Shortener"
+auth = "Awa"
+descript = "Shlink URL Shortener: Shlink 的 TOS 认证网关、访问审计与 webhook 事件入口；把短链/访问/标签/域名/用户事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/shlink-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[en-us]
+name = "Shlink URL Shortener"
+auth = "Awa"
+descript = "Shlink URL Shortener: TOS-authenticated gateway, access audit and webhook event bridge for Shlink. Normalizes short URL, visit, tag, domain and user events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/shlink-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[fr-fr]
+name = "Shlink URL Shortener"
+auth = "Awa"
+descript = "Shlink URL Shortener: TOS-authenticated gateway, access audit and webhook event bridge for Shlink. Normalizes short URL, visit, tag, domain and user events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/shlink-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[de-de]
+name = "Shlink URL Shortener"
+auth = "Awa"
+descript = "Shlink URL Shortener: TOS-authenticated gateway, access audit and webhook event bridge for Shlink. Normalizes short URL, visit, tag, domain and user events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/shlink-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[it-it]
+name = "Shlink URL Shortener"
+auth = "Awa"
+descript = "Shlink URL Shortener: TOS-authenticated gateway, access audit and webhook event bridge for Shlink. Normalizes short URL, visit, tag, domain and user events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/shlink-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[es-es]
+name = "Shlink URL Shortener"
+auth = "Awa"
+descript = "Shlink URL Shortener: TOS-authenticated gateway, access audit and webhook event bridge for Shlink. Normalizes short URL, visit, tag, domain and user events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/shlink-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[hu-hu]
+name = "Shlink URL Shortener"
+auth = "Awa"
+descript = "Shlink URL Shortener: TOS-authenticated gateway, access audit and webhook event bridge for Shlink. Normalizes short URL, visit, tag, domain and user events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/shlink-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ja-jp]
+name = "Shlink URL Shortener"
+auth = "Awa"
+descript = "Shlink URL Shortener: Shlink 的 TOS 认证网关、访问审计与 webhook 事件入口；把短链/访问/标签/域名/用户事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/shlink-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ko-kr]
+name = "Shlink URL Shortener"
+auth = "Awa"
+descript = "Shlink URL Shortener: Shlink 的 TOS 认证网关、访问审计与 webhook 事件入口；把短链/访问/标签/域名/用户事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/shlink-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[pl-pl]
+name = "Shlink URL Shortener"
+auth = "Awa"
+descript = "Shlink URL Shortener: TOS-authenticated gateway, access audit and webhook event bridge for Shlink. Normalizes short URL, visit, tag, domain and user events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/shlink-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ru-ru]
+name = "Shlink URL Shortener"
+auth = "Awa"
+descript = "Shlink URL Shortener: TOS-authenticated gateway, access audit and webhook event bridge for Shlink. Normalizes short URL, visit, tag, domain and user events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/shlink-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[tr-tr]
+name = "Shlink URL Shortener"
+auth = "Awa"
+descript = "Shlink URL Shortener: TOS-authenticated gateway, access audit and webhook event bridge for Shlink. Normalizes short URL, visit, tag, domain and user events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/shlink-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[pt-pt]
+name = "Shlink URL Shortener"
+auth = "Awa"
+descript = "Shlink URL Shortener: TOS-authenticated gateway, access audit and webhook event bridge for Shlink. Normalizes short URL, visit, tag, domain and user events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/shlink-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[cs-cz]
+name = "Shlink URL Shortener"
+auth = "Awa"
+descript = "Shlink URL Shortener: TOS-authenticated gateway, access audit and webhook event bridge for Shlink. Normalizes short URL, visit, tag, domain and user events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/shlink-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[da-dk]
+name = "Shlink URL Shortener"
+auth = "Awa"
+descript = "Shlink URL Shortener: TOS-authenticated gateway, access audit and webhook event bridge for Shlink. Normalizes short URL, visit, tag, domain and user events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/shlink-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[nl-nl]
+name = "Shlink URL Shortener"
+auth = "Awa"
+descript = "Shlink URL Shortener: TOS-authenticated gateway, access audit and webhook event bridge for Shlink. Normalizes short URL, visit, tag, domain and user events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/shlink-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[nb-no]
+name = "Shlink URL Shortener"
+auth = "Awa"
+descript = "Shlink URL Shortener: TOS-authenticated gateway, access audit and webhook event bridge for Shlink. Normalizes short URL, visit, tag, domain and user events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/shlink-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[sv-se]
+name = "Shlink URL Shortener"
+auth = "Awa"
+descript = "Shlink URL Shortener: TOS-authenticated gateway, access audit and webhook event bridge for Shlink. Normalizes short URL, visit, tag, domain and user events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/shlink-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[el-gr]
+name = "Shlink URL Shortener"
+auth = "Awa"
+descript = "Shlink URL Shortener: TOS-authenticated gateway, access audit and webhook event bridge for Shlink. Normalizes short URL, visit, tag, domain and user events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/shlink-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ro-ro]
+name = "Shlink URL Shortener"
+auth = "Awa"
+descript = "Shlink URL Shortener: TOS-authenticated gateway, access audit and webhook event bridge for Shlink. Normalizes short URL, visit, tag, domain and user events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/shlink-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[th-th]
+name = "Shlink URL Shortener"
+auth = "Awa"
+descript = "Shlink URL Shortener: TOS-authenticated gateway, access audit and webhook event bridge for Shlink. Normalizes short URL, visit, tag, domain and user events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/shlink-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[vi-vn]
+name = "Shlink URL Shortener"
+auth = "Awa"
+descript = "Shlink URL Shortener: TOS-authenticated gateway, access audit and webhook event bridge for Shlink. Normalizes short URL, visit, tag, domain and user events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/shlink-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[id-id]
+name = "Shlink URL Shortener"
+auth = "Awa"
+descript = "Shlink URL Shortener: TOS-authenticated gateway, access audit and webhook event bridge for Shlink. Normalizes short URL, visit, tag, domain and user events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/shlink-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ar-sa]
+name = "Shlink URL Shortener"
+auth = "Awa"
+descript = "Shlink URL Shortener: TOS-authenticated gateway, access audit and webhook event bridge for Shlink. Normalizes short URL, visit, tag, domain and user events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/shlink-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[he-il]
+name = "Shlink URL Shortener"
+auth = "Awa"
+descript = "Shlink URL Shortener: TOS-authenticated gateway, access audit and webhook event bridge for Shlink. Normalizes short URL, visit, tag, domain and user events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/shlink-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
