@@ -1,0 +1,2 @@
+#!/bin/sh
+exec /usr/bin/python3 /usr/local/shlink-sso/bin/gateway_server.py --app shlink-sso --adapter shlink
